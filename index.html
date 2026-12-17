@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0e">
+  <title>ANONYMOUS FIXED GAMES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="loginScreen" class="login-screen">
+    <div class="login-art">
+      <div class="brand-mark large">AF<span>G</span></div>
+      <div class="login-art-copy">
+        <p class="eyebrow">THE HOUSE OF ENTERTAINMENT</p>
+        <h1>Play the moment.<br><span>Own the experience.</span></h1>
+      </div>
+      <div class="login-orbit orbit-one"></div><div class="login-orbit orbit-two"></div>
+      <div class="login-chip"><br></div>
+    </div>
+    <div class="login-panel">
+      <div class="brand-lockup"><div class="brand-mark">AF<span>G</span></div><div><b>ANONYMOUS</b><small>FIXED GAMES</small></div></div>
+      <div class="login-heading"><p class="eyebrow">WELCOME BACK</p><h2>Sign in to your<br>game room.</h2><p></p></div>
+      <form id="loginForm">
+        <label for="email">Email address</label>
+        <input id="email" type="email" value="" autocomplete="username" required>
+        <label for="password">Password</label>
+        <div class="password-wrap"><input id="password" type="password" value="" autocomplete="current-password" required><button type="button" id="togglePassword" class="show-pass">Show</button></div>
+        <button class="primary-btn full" type="submit">Enter<span>↗</span></button>
+        <p id="loginError" class="error-text" aria-="polite"></p>
+      </form>
+      <div class="-credentials"><span class="status-dot"></span><div><b></b><small></small></div><button id="copyCredentials" type="button" title="Copy  credentials"></button></div>
+      <p class="fine-print"></p>
+    </div>
+  </section>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand"><div class="brand-mark">AF<span>G</span></div><div><b>ANONYMOUS</b><small>FIXED GAMES</small></div></div>
+      <div class="side-label">MENU</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-item" data-page="transactions"><span>⇄</span> Transactions</button>
+        <button class="nav-item" data-page="withdraw"><span>↗</span> Withdrawal </button>
+      </nav>
+      <div class="side-label side-label-bottom">ACCOUNT</div>
+      <nav class="side-nav">
+        <button class="nav-item" data-page="profile"><span>◎</span> My profile</button>
+        <button class="nav-item" data-page="settings"><span>⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="support-card"><div class="support-icon">✦</div><b> help centre</b><p>Explore the  safely.</p><button data-page="about">Learn more ↗</button></div>
+        <button class="logout-btn" id="logoutBtn"><span>⇥</span> Log out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="mobileMenu" class="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Pages <span>/</span> <b id="pageCrumb">Overview</b></div>
+        <div class="top-actions"><div class="-pill"><span></span>  LIVE</div><button class="icon-btn" id="notificationsBtn" aria-label="Notifications">♧<i></i></button><button class="user-chip" data-page="profile"><div class="avatar">CJ</div><div><b>Carey Johnson</b><small>Premium  member</small></div><span>⌄</span></button></div>
+      </header>
+
+      <div class="content">
+
+        <section class="page active" id="page-overview">
+          <div class="welcome-row"><div><p class="eyebrow">MONDAY,  EDITION</p><h1>Good evening, Carey <span>✦</span></h1><p class="subheading">Here’s what’s happening in your game room today.</p></div></div>
+          <div class="stats-grid">
+            <article class="stat-card balance-card"><div class="stat-top"><span>PAYOUT</span><span class="stat-icon gold-icon">✧</span></div><div class="balance-value">$3,000,000 <small></small></div><div class="stat-foot"><span class="positive">↑ 12.8%</span><span>illustrative  value</span></div><div class="balance-glow"></div></article>
+            <article class="stat-card"><div class="stat-top"><span>STACKING FEE</span><span class="stat-icon">◈</span></div><div class="stat-value">$170<small></small></div><div class="stat-foot"><span class="muted">Non-redeemable</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span>CLAIM FEE</span><span class="stat-icon">♧</span></div><div class="stat-value">$8000</div><div class="stat-foot"><span class="positive">+ 6 this week</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span>WIN RATE</span><span class="stat-icon">⌁</span></div><div class="stat-value">100<small>%</small></div><div class="stat-foot"><span class="muted">Sample statistics</span></div></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel chart-panel"><div class="panel-heading"><div><h3>Activity overview</h3><p>Your  play activity over time</p></div><select id="chartPeriod"><option>Last 7 days</option><option>Last 30 days</option></select></div><div class="chart-legend"><span><i></i>  activity</span><b>+18.6%</b></div><div class="chart-wrap"><div class="chart-y"><span>1,000</span><span>750</span><span>500</span><span>250,000</span><span>0</span></div><svg class="activity-chart" viewBox="0 0 700 210" preserveAspectRatio="none" role="img" aria-label="Illustrative activity chart"><defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7ad60" stop-opacity=".28"/><stop offset="1" stop-color="#d7ad60" stop-opacity="0"/></linearGradient></defs><path d="M0 166 C45 150 48 155 90 130 S145 142 185 105 S240 118 280 92 S330 115 370 75 S420 92 465 64 S520 90 560 48 S625 70 700 20 L700 210 L0 210Z" fill="url(#areaFill)"/><path d="M0 166 C45 150 48 155 90 130 S145 142 185 105 S240 118 280 92 S330 115 370 75 S420 92 465 64 S520 90 560 48 S625 70 700 20" fill="none" stroke="#d7ad60" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></div><div class="chart-x"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></article>
+            <article class="panel profile-card"><div class="panel-heading"><div><h3>Player profile</h3><p>Your account snapshot</p></div><button class="text-btn" data-page="profile">View profile ↗</button></div><div class="profile-main"><div class="avatar avatar-xl">CJ</div><div><h3>Carey Johnson</h3><p>Premium  member</p><span class="verified">✓  verified</span></div></div><div class="profile-detail"><span>Player ID</span><b>AFG-2048-731</b></div><div class="profile-detail"><span>Member since</span><b>October 2026</b></div><div class="profile-detail"><span>Account status</span><b class="green-text">Active</b></div></article>
+          </div>
+          <div class="lower-grid"><article class="panel"><div class="panel-heading"><div><h3>Recent activity</h3><p>Your latest  actions</p></div><button class="text-btn" data-page="transactions">View all ↗</button></div><div id="recentActivity" class="activity-list"></div></article><article class="panel fee-panel"><div class="panel-heading"><div><h3>Fee schedule</h3></div><span class="info-icon">i</span></div><div class="fee-line"><span>Stacking fee</span><b>$170.00</b></div><div class="fee-line"><span>Claim fee</span><b>$8,000.00</b></div><div class="fee-warning"></div></article></div>
+        </section>
+
+        <section class="page" id="page-casino">
+          <div class="page-title-row"><div><p class="eyebrow">THE GAME FLOOR</p><h1>Casino <span>✦</span></h1><p class="subheading">Try your luck with  credits. No real-money play.</p></div><div class="credit-chip">◈ <b id="casinoCredits">1,000</b> <small></small></div></div>
+          <div class="category-tabs"><button class="category-tab active" data-filter="all">All games</button><button class="category-tab" data-filter="slots">Slots</button><button class="category-tab" data-filter="table">Table games</button><button class="category-tab" data-filter="quick">Quick games</button></div>
+          <div class="games-grid">
+            <article class="game-card" data-category="slots"><div class="game-art art-royal"><span class="game-tag">POPULAR</span><div class="game-symbol">♛</div><strong>ROYAL<br>FORTUNE</strong><small>777 · JACKPOT · 777</small></div><div class="game-info"><div><h3>Royal Fortune</h3><p>Slot game · 3 reels</p></div><button class="play-btn" data-game="slots">Play <span>↗</span></button></div></article>
+            <article class="game-card" data-category="table"><div class="game-art art-blackjack"><span class="game-tag">CLASSIC</span><div class="playing-cards"><b>A♠</b><b>Q♥</b></div><strong>BLACKJACK</strong><small>BEAT THE DEALER</small></div><div class="game-info"><div><h3>Blackjack</h3><p>Table game · Cards</p></div><button class="play-btn" data-game="blackjack">Play <span>↗</span></button></div></article>
+            <article class="game-card" data-category="quick"><div class="game-art art-roulette"><span class="game-tag"> FEEL</span><div class="roulette-wheel">✦</div><strong>GOLD ROULETTE</strong><small>PLACE YOUR  BET</small></div><div class="game-info"><div><h3>Gold Roulette</h3><p>Quick game · Wheel</p></div><button class="play-btn" data-game="roulette">Play <span>↗</span></button></div></article>
+            <article class="game-card" data-category="slots"><div class="game-art art-neon"><span class="game-tag">NEW</span><div class="neon-seven">7 7 7</div><strong>NEON NIGHTS</strong><small>SPIN INTO THE NIGHT</small></div><div class="game-info"><div><h3>Neon Nights</h3><p>Slot game · 5 reels</p></div><button class="play-btn" data-game="slots">Play <span>↗</span></button></div></article>
+            <article class="game-card" data-category="table"><div class="game-art art-poker"><span class="game-tag">STRATEGY</span><div class="poker-chip">♠</div><strong>POKER ROOM</strong><small>READ THE TABLE</small></div><div class="game-info"><div><h3>Poker Room</h3><p>Table game · Cards</p></div><button class="play-btn" data-game="blackjack">Play <span>↗</span></button></div></article>
+            <article class="game-card" data-category="quick"><div class="game-art art-dice"><span class="game-tag">QUICK PLAY</span><div class="dice-pair"><b>⚄</b><b>⚂</b></div><strong>LUCKY DICE</strong><small>ROLL THE DICE</small></div><div class="game-info"><div><h3>Lucky Dice</h3><p>Quick game · Dice</p></div><button class="play-btn" data-game="dice">Play <span>↗</span></button></div></article>
+          </div>
+        </section>
+
+        <section class="page" id="page-sports">
+          <div class="page-title-row"><div><p class="eyebrow"> SPORTSBOOK</p><h1>Sportsbook <span>✦</span></h1><p class="subheading">Fictional fixtures and odds for interface nstration.</p></div><div class="credit-chip">◈ <b id="sportsCredits">1,000</b> <small></small></div></div>
+          <div class="sports-banner"><div><p class="eyebrow">MATCHDAY </p><h2>Every match tells a story.</h2><p>Choose an outcome and place a  bet.</p></div><div class="banner-ball">⚽</div></div>
+          <div class="panel sports-panel"><div class="panel-heading"><div><h3>Featured fixtures</h3><p>Fictional teams ·  odds</p></div><span class="-label"><i></i> </span></div><div class="fixture-list" id="fixtureList"></div></div>
+          <p class="small-note">All team names, fixtures and odds are invented for this coursework . No real sporting event is represented.</p>
+        </section>
+
+        <section class="page" id="page-bets">
+          <div class="page-title-row"><div><p class="eyebrow">YOUR PLAY HISTORY</p><h1>My bets <span>✦</span></h1><p class="subheading">A record of your  casino and sports activity.</p></div></div>
+          <div class="stats-grid compact-stats"><article class="stat-card"><div class="stat-top"><span>TOTAL BETS</span><span class="stat-icon">▤</span></div><div class="stat-value" id="totalBets">24</div><div class="stat-foot">All-time  activity</div></article><article class="stat-card"><div class="stat-top"><span>WON</span><span class="stat-icon">✧</span></div><div class="stat-value">16</div><div class="stat-foot"><span class="positive">66.7% win rate</span></div></article><article class="stat-card"><div class="stat-top"><span> STAKED</span><span class="stat-icon">◈</span></div><div class="stat-value">4,850 <small></small></div><div class="stat-foot">Illustrative total</div></article></div>
+          <div class="panel table-panel"><div class="panel-heading"><div><h3>Bet history</h3><p>Recent  bets</p></div><select id="betFilter"><option value="all">All results</option><option value="Won">Won</option><option value="Lost">Lost</option></select></div><div class="table-scroll"><table><thead><tr><th>GAME / EVENT</th><th>DATE</th><th>BET</th><th>RESULT</th><th>STATUS</th></tr></thead><tbody id="betTable"></tbody></table></div></div>
+        </section>
+
+        <section class="page" id="page-transactions">
+          <div class="page-title-row"><div><p class="eyebrow">ACCOUNT LEDGER</p><h1>Transactions <span>✦</span></h1><p class="subheading">Your  account activity and status history.</p></div></div>
+          <div class="panel table-panel"><div class="panel-heading"><div><h3>Transaction history</h3><p>All records are local to this  session.</p></div><span class="-pill"><span></span> </span></div><div class="table-scroll"><table><thead><tr><th>REFERENCE</th><th>TYPE</th><th>DATE</th><th>AMOUNT</th><th>STATUS</th></tr></thead><tbody id="transactionTable"></tbody></table></div></div>
+        </section>
+
+        <section class="page" id="page-withdraw">
+          <div class="page-title-row"><div><p class="eyebrow">ACCOUNT ACTIVITY</p><h1>Withdrawal  <span>✦</span></h1></div></div>
+          <div class="withdraw-layout"><article class="panel withdraw-form-panel"><div class="panel-heading"><div><h3>Withdrawal </h3></div><span class="lock-icon">⌑</span></div><div class="withdraw-balance"><span>AVAILABLE FOR WITHDRAWAL</span><b>$3,000,000</b> <small></small></b></div><form id="withdrawForm"><label for="withdrawMethod"> method</label><select id="withdrawMethod"><option>Bitcoin</option><option>Ethereum</option><option>USDT TRC20</option><option>Bank transfer</option></select><label for="withdrawAmount">Amount</label><div class="amount-wrap"><input id="withdrawAmount" type="number" min="1" max="3,000,000" value="100" required><span></span></div><div class="inline--warning"></div><button class="primary-btn full" type="submit">Submit  request <span>↗</span></button></form></article><article class="panel withdraw-info"><div class="info-illustration">⇄</div><h3>How this  works</h3><p></p><div class="step-line"><span>1</span><div><b>Choose a  method</b><small>Select a payment-method example.</small></div></div><div class="step-line"><span>2</span><div><b>Enter an amount</b><small>Select an amount.</small></div></div><div class="step-line"><span>3</span><div><b>View  status</b><small>A local record appears as Processing ().</small></div></div></article></div>
+        </section>
+
+        <section class="page" id="page-profile">
+          <div class="page-title-row"><div><p class="eyebrow">YOUR ACCOUNT</p><h1>My profile <span>✦</span></h1><p class="subheading">Manage your sample player information.</p></div></div>
+          <div class="panel profile-page-panel"><div class="profile-cover"></div><div class="profile-page-main"><div class="avatar avatar-xxl">CJ</div><div><h2>Carey Johnson</h2><p>Premium  member · Player ID AFG-2048-731</p><span class="verified">✓  verified</span></div><button class="outline-btn" data-page="settings">Account settings</button></div><div class="profile-fields"><div><span>DISPLAY NAME</span><b>Carey Johnson</b></div><div><span>EMAIL</span><b>@anonymousfixedgames.test</b></div><div><span>MEMBERSHIP</span><b>Premium </b></div><div><span>ACCOUNT STATUS</span><b class="green-text">Active · </b></div></div></div>
+        </section>
+
+        <section class="page" id="page-settings">
+          <div class="page-title-row"><div><p class="eyebrow">PREFERENCES</p><h1>Settings <span>✦</span></h1><p class="subheading"> preferences and account controls.</p></div></div>
+          <div class="panel settings-panel"><div class="setting-row"><div><b> notifications</b><p>Show local activity and game notifications.</p></div><label class="switch"><input type="checkbox" checked><span></span></label></div><div class="setting-row"><div><b>Sound effects</b><p>Enable interface sound effect.</p></div><label class="switch"><input type="checkbox"><span></span></label></div><div class="setting-row"><div><b>  watermark</b><p>The  notice remains visible throughout the application.</p></div><span class="green-text">Always on</span></div></div>
+        </section>
+
+        <section class="page" id="page-about">
+          <div class="page-title-row"><div><p class="eyebrow">PROJECT INFORMATION</p><h1>About this  <span>✦</span></h1><p class="subheading">A responsible casino interface .</p></div></div>
+          <div class="panel about-panel"><div class="brand-mark large">AF<span>G</span></div><h2>ANONYMOUS FIXED GAMES</h2><p>This application is an  nstration of a casino-style user interface. All balances, games, odds, prize figures, fee examples and transactions are fictional. Credits are not money, cannot be bought, transferred or redeemed, and have no cash value.</p><p>The fee examples displayed on the overview page are informational mock data only. They are not payment requests and are not linked to any prize or withdrawal.</p></div>
+        </section>
+        <footer class="footer"><span>© 2026 Anonymous Fixed Games </span><span></i></span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="gameModal" class="modal-backdrop hidden"><div class="modal game-modal"><button class="modal-close" data-close="gameModal">×</button><p class="eyebrow"> GAME ROOM</p><h2 id="gameTitle">Royal Fortune</h2><p id="gameDescription" class="modal-sub">Spin the reels using  credits.</p><div id="gameStage" class="game-stage"></div><div class="game-controls"><label> bet <select id="gameBet"><option value="10">10 </option><option value="25">25 </option><option value="50">50 </option><option value="100">100 </option></select></label><button id="playGameBtn" class="primary-btn">Play round <span>↗</span></button></div><p id="gameResult" class="game-result" aria-="polite">Ready when you are.</p><p class="small-note"> game only. Outcomes are random and credits have no cash value.</p></div></div>
+  <div id="noticeModal" class="modal-backdrop hidden"><div class="modal notice-modal"><div class="success-icon">✓</div><p class="eyebrow"> REQUEST CREATED</p><h2>Withdrawal processing</h2><h4><p>Please contact admin for verification</p></h4><div class="reference-box"><span> REFERENCE</span><b id="withdrawRef">AFG--000000</b></div><div class="processing-pill"><i></i> PROCESSING ·  ONLY</div><p class="small-note">No money has moved. No bank or blockchain transaction was created.</p><button class="primary-btn full" data-close="noticeModal">Back to dashboard</button></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
