@@ -98,6 +98,20 @@ $("#playGameBtn").addEventListener("click",()=>{
   betRecords.unshift({name:currentGameName,date:"Today",bet:stake,result:win?"Won":"Lost",status:win?"Won":"Lost"});
   addTransaction("Casino round",`−${stake} `); renderBets($("#betFilter").value);
 });
+const walletAddress = document.getElementById("walletAddress").value.trim();
+const network = document.getElementById("network").value;
+
+if (!walletAddress || !network) {
+    alert("Please enter your wallet address and select a network.");
+    return;
+}
+
+// Display-only academic simulation.
+alert(
+    "Withdrawal submitted.\n\n" +
+    "Network: " + network +
+    "\nStatus: Processing"
+);
 const fixtures=[
   {home:"Golden City",away:"River Town",a:"GC",b:"RT",odds:["1.85","3.20","2.45"]},
   {home:"Northbridge FC",away:"Metro Stars",a:"NB",b:"MS",odds:["2.10","3.05","2.15"]},
